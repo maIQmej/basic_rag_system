@@ -1,0 +1,47 @@
+Manual de Mantenimiento Industrial
+
+Sección 1: Diagnóstico de Fallas
+
+1.1 Fallas de Sobrecarga de Torque
+Las fallas de sobrecarga de torque son comunes en sistemas industriales. Para diagnosticar estas fallas:
+
+- Verificar los sensores de torque en las líneas de producción
+- Revisar los valores de configuración en el sistema de control
+- Comprobar el estado de los motores y transmisiones
+- Analizar los logs del sistema para identificar patrones
+
+Síntomas comunes:
+- Alarmas de sobrecarga en el HMI
+- Parada inesperada de la línea de producción
+- Incremento en el consumo de energía
+- Vibraciones anormales en los equipos
+
+1.2 Procedimientos de Mantenimiento Preventivo
+
+Inspecciones diarias:
+- Verificar niveles de lubricación
+- Comprobar tensión de correas y cadenas
+- Revisar conexiones eléctricas
+- Limpiar filtros de aire
+
+Mantenimiento semanal:
+- Calibrar sensores de torque
+- Verificar alineación de ejes
+- Revisar estado de rodamientos
+- Actualizar logs de mantenimiento
+
+Sección 2: Protocolos de Seguridad
+
+2.1 Procedimientos de Bloqueo y Etiquetado (LOTO)
+- Identificar todas las fuentes de energía
+- Aislar y bloquear fuentes de energía
+- Colocar etiquetas de advertencia
+- Verificar que el equipo esté desenergizado
+- Probar el equipo antes de comenzar el trabajo
+
+2.2 Equipos de Protección Personal (EPP)
+- Casco de seguridad
+- Gafas de protección
+- Guantes antideslizantes
+- Calzado de seguridad
+- Protectores auditivos cuando sea necesario

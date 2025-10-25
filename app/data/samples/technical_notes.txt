@@ -1,0 +1,51 @@
+Notas Técnicas - Sistema de Control Industrial
+
+Configuración de Sensores de Torque
+
+Los sensores de torque deben configurarse con los siguientes parámetros:
+
+- Rango de medición: 0-1000 Nm
+- Frecuencia de muestreo: 100 Hz
+- Umbral de alarma: 950 Nm
+- Tiempo de retardo: 2 segundos
+
+Troubleshooting de Alarmas
+
+Códigos de Error Comunes:
+
+E001 - Sensor de torque fuera de rango
+Solución: Verificar conexiones del sensor y calibración
+
+E002 - Sobrecarga de torque detectada
+Solución: Reducir carga o verificar configuración del sistema
+
+E003 - Fallo en comunicación con sensor
+Solución: Verificar cableado y configuración de red
+
+E004 - Temperatura del motor excesiva
+Solución: Verificar ventilación y lubricación
+
+Procedimientos de Calibración
+
+1. Asegurar que el sistema esté en modo de mantenimiento
+2. Conectar equipo de calibración certificado
+3. Aplicar torques conocidos de referencia
+4. Ajustar parámetros de calibración según especificaciones
+5. Documentar resultados de calibración
+6. Restaurar sistema a modo operativo
+
+Mantenimiento Predictivo
+
+Indicadores clave a monitorear:
+- Temperatura de operación
+- Vibración de componentes
+- Consumo de corriente
+- Presión de lubricación
+- Condición de filtros
+
+Frecuencias de monitoreo:
+- Temperatura: Cada 15 minutos
+- Vibración: Cada 4 horas
+- Corriente: Cada hora
+- Presión: Cada 30 minutos
+- Filtros: Inspección visual diaria
